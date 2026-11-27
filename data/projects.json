@@ -17,8 +17,8 @@
     "image": "assets/img/projects/postgradearn.png",
     "description": "This project uses data from the U.S. Department of Education's College Scorecard, which provides comprehensive information on post-graduation earnings outcomes and institutional characteristics for federally-aided students.",
     "links": {
-      "repo": "https://github.com/Roseyroseo/Institutional-Characteristic-Effects-on-Post-Graduation-Earnings",
-      "slides": "https://docs.google.com/presentation/d/1WP0WFLKBwMawJKC5MShCxtom8hKmq8fM5D1TlRLrvhA/edit?usp=sharing"
+      "slides": "https://docs.google.com/presentation/d/1WP0WFLKBwMawJKC5MShCxtom8hKmq8fM5D1TlRLrvhA/edit?usp=sharing",
+      "repo": "https://github.com/Roseyroseo/Institutional-Characteristic-Effects-on-Post-Graduation-Earnings"
     }
   },
   {
