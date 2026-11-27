@@ -92,7 +92,10 @@
     "title": "Computer Architecture Antics: Building a Raspberry Pi Mini Arcade",
     "year": "2022",
     "image": "assets/img/projects/picade.webp",
-    "description": "Taking Computer Architecture just to build a personal arcade and have a legitimate excuse to allocate time for video games. 🌸"
+    "description": "Taking Computer Architecture just to build a personal arcade and have a legitimate excuse to allocate time for video games. 🌸",
+    "links": {
+      "slides": "https://docs.google.com/presentation/d/1s-mUCzKNnQib3dYEqLjU9FPORBe2-HtPB5C0XgxwhQc/edit?usp=sharing"
+    }
   },
   {
     "title": "The Coded Gaze: Raising Awareness about Algorithmic Bias",
