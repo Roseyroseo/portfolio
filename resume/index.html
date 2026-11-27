@@ -1,90 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume</title>
-    <link rel="stylesheet" href="../style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Rosey A. Gutierrez</title>
+  <meta name="description" content="Resumes for Rosey A. Gutierrez, tailored by role.">
+  <script>try { document.documentElement.style.colorScheme = localStorage.colorScheme || ''; } catch (e) {}</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module" src="../assets/js/global.js"></script>
+  <script type="module" src="../assets/js/resume.js"></script>
 </head>
 <body>
-    <h1>Resume</h1>
-    <header>
-        <h2>Rosey Gutierrez</h2>
-        <p>Email: rgutierrezmeza@ucsd.edu | LinkedIn: <a href="https://www.linkedin.com/in/rosey-a-gutierrez" target="_blank">Rosey A Gutierrez</a></p>
+  <main id="main">
+    <header class="page-intro">
+      <p class="eyebrow">Resume</p>
+      <h1>Resume</h1>
+      <p>Choose the version that best matches the role you're hiring for.</p>
     </header>
 
-    <section>
-        <h2>Summary</h2>
-        <p>Aspiring Data Scientist with 2 years of academic experience in applying statistical modeling, machine learning, and data visualization techniques. 
-            Proficient in Python, Java, R, SQL, JavaScript, HTML, and CSS. Organizational Leadership experience and proficient in Information Technology,
-            Computer Architecture, and various software platforms, ranging from creative to business applications. 
-            Highly adaptable individual eager to grow, connect and learn. </p>
-    </section>
+    <!-- The dropdown options come from data/resumes.json (see assets/js/resume.js) -->
+    <div class="resume-toolbar">
+      <label>
+        Role
+        <select id="resume-select"></select>
+      </label>
+      <a class="btn btn--primary" id="resume-download" href="#" download>Download PDF</a>
+    </div>
+    <p class="resume-description" id="resume-description"></p>
 
-    <section>
-        <h2>Skills</h2>
-        <ul>
-            <li>Programming Languages: Python, R, Java, JavaScript, SQL, CSS, HTML, Jack, Assembly</HTML></li>
-            <li>Statistical Analysis: NumPy, SciPy, AstroPy, StatsModels</li>
-            <li>Data Analysis: Pandas, Excel</li>
-            <li>Web Scraping: BeautifulSoup, Scrapy</li>
-            <li>Machine Learning: Scikit-Learn, TensorFlow, PyTorch</li>
-            <li>Data Visualization: Matplotlib, Seaborn, Plotly, Pandas, D3</li>
-            <li>Database Management: MySQL, SQLite, PostgreSQL, MongoDB</li>
-            <li>Web Development: React, Node.js</li>
-            <li>Cloud Computing: AWS, Docker, Azure</li>
-            <li>Version Control: Git, GitHub</li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>Experience</h2>
-        <article>
-            <h4>Computer Science Campus Aide III | MiraCosta College | Aug 2021 - Jun 2023</h3>
-            <ul>
-                <li>Worked closely with the Computer Science Department Chair to improve outreach, engagement and student involvement in the MiraCosta Computer Science Department.</li>
-                <li>Supported student organizations and created outreach events for local schools to empower minoritized students to pursue STEM.</li>
-                <li>Organized Computer and Data Science Industry panels to provide networking opportunities for students.</li>
-            </ul>
-        </article>
-
-        <article>
-            <h4>Lead Teaching Assistant - <a href="https://calearninglab.org/project/giving-ownership-of-active-learning-to-students-in-computer-science/">GOALS in CS</a> | MiraCosta College & California State University, San Marcos | Aug 2020 - Jun 2023</h3>
-            <ul>
-                <li>Research and development of culturally sustainable course materials for Computer Science education.</li>
-                <li>Managed a team of other student TAs to effectively support Computer Science students.</li>
-                <li>Development of no-cost textbook resources using Carnegie Mellon's Open Learning Initiative platform.</li>
-            </ul>
-        </article>
-
-        <article>
-            <h4>Undergraduate Researcher (LAMAT Fellow) | University of California, Santa Cruz | Dec 2020 - Aug 2021</h3>
-            <ul>
-                <li>Worked with several research mentors in the field of Computational Astrophysics.</li>
-                <li>Worked with a database spanning a catalog of 500k + galaxies in order to study those with broad line features in their galactic nuclei.</li>
-                <li>Analyzed astronomical data and performed simulations.</li>
-            </ul>
-        </article>
-
-        <article>
-            <h4>Computer Science Internship | MiraCosta College | Jan 2020 - Jun 2020</h3>
-            <ul>
-                <li>AWS research towards departmental scaling solutions.</li>
-                <li>Implemented remote server resources for student organizations, and scalable environments for labs and assignments.</li>
-                <li>AWS Cloud Practitioner Certification.</li>
-            </ul>
-        </article>
-    </section>
-
-    <section>
-        <h2>Education</h2>
-        <p><strong>Bachelor of Science - BS, Data Science</strong> – University of California San Diego | 2026</p>
-        <p><strong>Associate of Arts- AA, Mathematics and Science</strong> – MiraCosta College | 2023</strong></p>
-    </section>
-
-    <footer>
-        <p><i>References available upon request.</i></p>
-    </footer>
-    <script type="module" src="../global.js"></script>
+    <div id="resume-frame">
+      <!-- PDF viewer is inserted here -->
+    </div>
+  </main>
 </body>
 </html>

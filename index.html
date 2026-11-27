@@ -1,29 +1,117 @@
 <!DOCTYPE html>
-<html lang="en" class="home">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rosey Gutierrez: Personal site and portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosey A. Gutierrez | Data Science for Public Policy</title>
+  <meta name="description" content="Rosey A. Gutierrez is a data scientist and Computational Social Science graduate student at UC San Diego working on algorithmic accountability and public-interest data science.">
+  <!-- Apply the saved theme before the page paints (avoids a light/dark flash) -->
+  <script>try { document.documentElement.style.colorScheme = localStorage.colorScheme || ''; } catch (e) {}</script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/global.js"></script>
+  <script type="module" src="assets/js/home.js"></script>
 </head>
 <body>
-    <h1>Rosey Gutierrez 🌸</h1>
-    
-    <img src="images/cherryblossoms.jpg" style="width: 850px; height: auto;" alt="Cherry Blossoms">
-    <p>I love learning about new things.    </p>
-    <script src="./global.js" type="module"></script>
+  <!-- Header and footer are added by assets/js/global.js -->
+  <main id="main">
 
-    <h2>Latest Projects</h2>
-    <div class="projects">
-    <!-- Dynamically added content will appear here -->
-    </div>
+    <!-- Hero: professional summary -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Data Science · Public Policy · Algorithmic Accountability</p>
+        <h1 id="hero-title">Rosey A. Gutierrez</h1>
+        <p class="hero__tagline">
+          I'm a data scientist working where public policy, technology, and community meet.
+          I use statistical modeling, machine learning, and spatial analysis to understand how
+          data-driven systems affect people, and to help public services work better for the
+          communities they serve.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="projects/">View projects</a>
+          <a class="btn btn--ghost" href="resume/">Resume</a>
+          <a class="btn btn--ghost" href="contact/">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero__image">
+        <img src="assets/img/cherryblossoms.webp" width="1600" height="1200"
+             alt="Branches of a cherry tree in full white and pale pink bloom against a soft blue sky">
+      </figure>
+    </section>
 
-    <h2>My GitHub Stats 💻🌸</h2>
-    <div id="profile-stats">
-    <!-- GitHub stats will be dynamically added here -->
-    </div>
-    <script src="./index.js" type="module" defer></script>
-    <script src="./index.js" type="module" defer></script>
-    <script src="./index.js" type="module" defer></script>
+    <!-- About me -->
+    <section class="section about" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">About me</h2>
+      </div>
+      <div class="about__text">
+        <p>
+          I'm a Master's student in Computational Social Science at UC San Diego, where I also
+          earned my B.S. in Data Science. My research focuses on auditing AI systems for bias.
+          On a four-person capstone team, I led the education portion of a large-scale audit of
+          large language models, analyzing about 47,000 evaluations across 11 models for
+          demographic bias in tasks like teacher evaluations and AI-text detection.
+        </p>
+        <p>
+          For my current capstone, I'm partnering with the San Diego Hunger Coalition to improve
+          the predictive model behind its Hunger Free San Diego work and to automate the data
+          workflow that supports it. I'm also completing the Certificate in Spatial Analysis at
+          UC San Diego's School of Global Policy and Strategy.
+        </p>
+        <p>
+          My path into data science started at MiraCosta College, where I founded Computer Science
+          for the Common Good, served as president of Women in Computer Science, and was lead
+          teaching assistant for <a href="https://calearninglab.org/project/giving-ownership-of-active-learning-to-students-in-computer-science/">GOALS in CS</a>, 
+          helping build culturally sustaining computer science course materials. 
+          That community work is why I do this: I want to bring the same care to public policy, at scale.
+        </p>
+      </div>
+    </section>
+
+    <!-- Focus areas -->
+    <section class="section" aria-labelledby="focus-title">
+      <div class="section-head">
+        <h2 id="focus-title">What I work on</h2>
+      </div>
+      <div class="focus-grid">
+        <article class="card">
+          <h3>Algorithmic accountability</h3>
+          <p>Designing and running bias audits of AI systems, with reproducible pipelines and clear statistical evidence about who is affected and how much.</p>
+        </article>
+        <article class="card">
+          <h3>Public-interest data science</h3>
+          <p>Working with community organizations and public agencies to turn messy data into models, tools, and workflows they can rely on.</p>
+        </article>
+        <article class="card">
+          <h3>Spatial analysis</h3>
+          <p>Mapping and modeling place-based patterns, like access to food, transit, and services, to inform local policy decisions.</p>
+        </article>
+      </div>
+      <ul class="toolkit" aria-label="Tools I use">
+        <li>Python</li><li>R</li><li>SQL</li><li>pandas</li><li>statsmodels</li><li>scikit-learn</li>
+        <li>D3.js</li><li>JavaScript</li><li>QGIS</li><li>Git</li>
+      </ul>
+    </section>
+
+    <!-- Featured projects: filled in by assets/js/home.js from data/projects.json -->
+    <section class="section" aria-labelledby="featured-title">
+      <div class="section-head">
+        <h2 id="featured-title">Featured projects</h2>
+        <a href="projects/">All projects →</a>
+      </div>
+      <div class="projects" id="featured-projects"></div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Let's work together</h2>
+      <p>I'm looking for policy, research, and data roles in San Diego and across California.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="contact/">Contact me</a>
+        <a class="btn btn--ghost" href="resume/">View my resume</a>
+      </div>
+    </section>
+
+  </main>
 </body>
 </html>

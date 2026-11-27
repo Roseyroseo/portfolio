@@ -1,0 +1,101 @@
+[
+  {
+    "title": "Investigating LLM Bias: A Human-Centered Audit",
+    "year": "2026",
+    "featured": true,
+    "image": "assets/img/projects/llm-bias.webp",
+    "description": "Capstone bias audit of large language models across education, legal, employment, and mental-health scenarios. I led the education analysis: about 47,000 evaluations across 11 models testing for demographic bias in teacher evaluations and AI-text detection.",
+    "links": {
+      "site": "https://roseyroseo.github.io/LLMbias_audits/",
+      "repo": "https://github.com/Roseyroseo/LLMbias_audits"
+    }
+  },
+  {
+    "title": "Cyclical Observations",
+    "year": "2025",
+    "featured": true,
+    "image": "assets/img/projects/bikewatch.webp",
+    "description": "Interactive map of bike traffic in the Boston area during different times of the day.",
+    "links": {
+      "site": "https://roseyroseo.github.io/CyclicalObservations/",
+      "repo": "https://github.com/Roseyroseo/CyclicalObservations"
+    }
+  },
+  {
+    "title": "Weather Patterns in US Cities",
+    "year": "2025",
+    "image": "assets/img/projects/weather.webp",
+    "description": "San Francisco shows a unique relationship between rain and sunshine not found in other cities."
+  },
+  {
+    "title": "Is Less More? Analyzing Ratings by Recipe Complexity",
+    "year": "2024",
+    "featured": true,
+    "image": "assets/img/projects/recipes.webp",
+    "description": "In our fast-paced world people have come to appreciate convenience and time savings anywhere possible, so are recipe ratings biased towards quick-and-easy solutions to feeding ourselves and our families? We analyze a dataset of over 400,000 recipes to find out.",
+    "links": {
+      "site": "https://roseyroseo.github.io/Is_Less_More-Analyzing_Ratings_by_Recipe_Complexity/",
+      "repo": "https://github.com/Roseyroseo/Is_Less_More-Analyzing_Ratings_by_Recipe_Complexity"
+    }
+  },
+  {
+    "title": "The Current State of Data Science: Compensation and Representation",
+    "year": "2024",
+    "image": "assets/img/projects/DSToday.webp",
+    "description": "As data science and machine learning evolve as some of the most dynamic and impactful domains in technology, we analyze trends and patterns using the 2020 Kaggle DS & ML Survey, which gathered responses from over 20,000 participants across 171 countries and territories."
+  },
+  {
+    "title": "Effects of Smoking on Gestation Development",
+    "year": "2024",
+    "image": "assets/img/projects/smoke.webp",
+    "description": "We studied a dataset of 1,236 babies to observe the difference in weight between babies born to mothers who smoked during their pregnancy and those who did not."
+  },
+  {
+    "title": "Student Attitudes and Behaviors Regarding Video Games during School in 1994",
+    "year": "2024",
+    "image": "assets/img/projects/vgames.webp",
+    "description": "Using a 1994 survey conducted at UC Berkeley for students enrolled in statistics courses, we observed attitudes towards video games and academic outcomes."
+  },
+  {
+    "title": "Analyzing High-Density Palindrome Clusters in DNA Sequences",
+    "year": "2024",
+    "image": "assets/img/projects/dna.webp",
+    "description": "We assess how the distribution of palindromes deviates from a uniform scatter across the DNA sequence and study whether the clusters are due to chance."
+  },
+  {
+    "title": "Linear Model Accuracy on Non-Linear Data",
+    "year": "2024",
+    "image": "assets/img/projects/line.webp",
+    "description": "Using data from a gamma transmission snow gauge in the Sierra Nevada mountains, we assess how linear models perform on data exhibiting an exponential decay pattern."
+  },
+  {
+    "title": "Adopt a Classroom: Encouraging STEM Education in Underserved Schools",
+    "year": "2023",
+    "image": "assets/img/projects/cscg.webp",
+    "description": "In collaboration with the Puente program, we created activities and workshops to encourage STEM education in underserved schools, and provided STEM kits to students as prizes."
+  },
+  {
+    "title": "Computer Architecture Antics: Building a Raspberry Pi Mini Arcade",
+    "year": "2022",
+    "image": "assets/img/projects/picade.webp",
+    "description": "Taking Computer Architecture just to build a personal arcade and have a legitimate excuse to allocate time for video games. 🌸"
+  },
+  {
+    "title": "The Coded Gaze: Raising Awareness about Algorithmic Bias",
+    "year": "2021",
+    "image": "assets/img/projects/coded.webp",
+    "description": "In collaboration with the Umoja Community, we raised awareness of the bias embedded in algorithms and its impact on marginalized communities, aiming to increase representation in tech and data science."
+  },
+  {
+    "title": "Observing Broad Line Features Within Active Galactic Nuclei",
+    "year": "2021",
+    "image": "assets/img/projects/lamat.webp",
+    "description": "Using a catalog from the Sloan Digital Sky Survey, we compared 2,000 galaxies with broad-line AGN features to a sample catalog of over 500,000 galaxies to infer characteristics unique to galaxies with broad-line features. Part of my 2021 LAMAT fellowship at UC Santa Cruz."
+  },
+  {
+    "title": "EChALE STEM Lotería Dealer",
+    "year": "2020",
+    "image": "assets/img/projects/echale.webp",
+    "description": "A card dealer application for the EChALE STEM Lotería game, used during cultural fundraiser nights."
+  }
+]

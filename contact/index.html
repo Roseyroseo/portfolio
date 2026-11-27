@@ -1,25 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me</title>
-    <link rel="stylesheet" href="../style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Rosey A. Gutierrez</title>
+  <meta name="description" content="Get in touch with Rosey A. Gutierrez.">
+  <script>try { document.documentElement.style.colorScheme = localStorage.colorScheme || ''; } catch (e) {}</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module" src="../assets/js/global.js"></script>
 </head>
 <body>
-    <h1>Contact</h1>
-    
-    <form action="mailto:rgm@ucsd.edu" method="GET">
+  <main id="main">
+    <header class="page-intro">
+      <p class="eyebrow">Contact</p>
+      <h1>Get in touch</h1>
+      <p>I'm open to full-time, part-time, fellowship, and internship opportunities in public policy, research, and data science.</p>
+    </header>
+
+    <div class="contact-layout">
+      <ul class="contact-list">
+        <li><strong>Email</strong><a href="mailto:rgutierrezmeza@ucsd.edu">rgutierrezmeza@ucsd.edu</a></li>
+        <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/rosey-a-gutierrez" target="_blank" rel="noopener noreferrer">linkedin.com/in/rosey-a-gutierrez</a></li>
+        <li><strong>GitHub</strong><a href="https://github.com/Roseyroseo" target="_blank" rel="noopener noreferrer">github.com/Roseyroseo</a></li>
+        <li><strong>Location</strong>San Diego County, California</li>
+      </ul>
+
+      <!-- On submit, global.js opens the visitor's email app with these fields filled in -->
+      <form id="contact-form" class="contact-form card">
         <label>
-            <span>Subject:</span>
-            <input name="subject" type="text">
+          Subject
+          <input name="subject" type="text" required>
         </label>
         <label>
-            <span>Message:</span>
-            <textarea name="body"></textarea>
+          Message
+          <textarea name="body" required></textarea>
         </label>
-        <button type="submit">Send</button>
-    </form>
-    <script type="module" src="../global.js"></script>
+        <button class="btn btn--primary" type="submit">Open in email app</button>
+        <p class="form-hint">This opens your email app with your message ready to send.</p>
+      </form>
+    </div>
+  </main>
 </body>
 </html>

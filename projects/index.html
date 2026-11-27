@@ -1,35 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
-    <link rel="stylesheet" href="../style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Rosey A. Gutierrez</title>
+  <meta name="description" content="Data science, research, and community projects by Rosey A. Gutierrez.">
+  <script>try { document.documentElement.style.colorScheme = localStorage.colorScheme || ''; } catch (e) {}</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module" src="../assets/js/global.js"></script>
+  <script type="module" src="../assets/js/projects.js"></script>
 </head>
 <body>
-    <h1>Projects</h1>
-    <div class="container">
+  <main id="main">
+    <header class="page-intro">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Projects</h1>
+      <p>Research, data analysis, and community projects. Filter by year with the chart, or search by keyword.</p>
+    </header>
 
-        <svg id="projects-pie-plot" viewBox="-50 -50 100 100">
-            <!-- Pie chart paths will be dynamically added here -->
-        </svg>
-        <ul class="legend">
-            <!-- Legend items will be dynamically added here -->
-        </ul>
-    </div>
+    <!-- Filters: pie chart of projects per year, year buttons, and search -->
+    <section class="project-filters" aria-label="Filter projects">
+      <svg id="projects-pie-plot" viewBox="-50 -50 100 100" role="img" aria-label="Number of projects per year"></svg>
+      <div class="filter-controls">
+        <ul class="legend" aria-label="Filter by year"></ul>
+        <input class="search-bar" type="search" aria-label="Search projects" placeholder="Search projects…">
+        <p class="result-count" aria-live="polite"></p>
+      </div>
+    </section>
 
-    <input 
-        class="searchBar"
-        type="search"
-        aria-label="Search projects"
-        placeholder="🔍 Search projects…"/>
-
-    <div class="projects">
-        <!-- Dynamically added content will appear here -->
-    </div>
-    
-    
-    <script src="../global.js" type="module"></script>
-    <script src="./projects.js" type="module"></script>
+    <!-- Project cards: filled in by assets/js/projects.js from data/projects.json -->
+    <div class="projects"></div>
+  </main>
 </body>
 </html>

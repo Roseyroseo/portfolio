@@ -1,5 +1,31 @@
-# Ignore the "node_modules" folder
+# --- Generated data -------------------------------------------------
+# Built by scripts/fetch-github-activity.mjs during deployment.
+# It is regenerated on every deploy, so it never needs to be committed.
+data/github-activity.json
+
+# Output of the old Elocuent workflow (no longer used)
+meta/loc.csv
+
+# Local build output (the deploy workflow assembles the site here)
+_site/
+
+# --- Dependencies ---------------------------------------------------
 node_modules/
 
-# ignore meta/loc.csv
-meta/loc.csv
+# --- Environment / secrets ------------------------------------------
+.env
+.env.*
+
+# --- Logs -----------------------------------------------------------
+*.log
+npm-debug.log*
+
+# --- OS files -------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor / IDE settings ------------------------------------------
+.vscode/
+.idea/
+*.swp

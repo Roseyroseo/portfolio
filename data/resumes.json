@@ -1,0 +1,20 @@
+[
+  {
+    "id": "policy",
+    "label": "Public Policy & Research",
+    "file": "assets/resumes/Rosey-Gutierrez-Resume-Public-Policy.pdf",
+    "description": "Policy analysis, research, and community-focused data work."
+  },
+  {
+    "id": "data",
+    "label": "Data Scientist / Analyst",
+    "file": "assets/resumes/Rosey-Gutierrez-Resume-Data-Science.pdf",
+    "description": "Statistical modeling, machine learning, and data analysis."
+  },
+  {
+    "id": "it",
+    "label": "IT / Information Systems",
+    "file": "assets/resumes/Rosey-Gutierrez-Resume-IT.pdf",
+    "description": "IT support, systems, cloud, and technical operations."
+  }
+]

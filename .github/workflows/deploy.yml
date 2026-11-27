@@ -1,0 +1,68 @@
+# Deploys the site to GitHub Pages.
+#
+# Runs on every push to main, once a day (so the Meta page's GitHub activity
+# stays current), and on demand from the Actions tab.
+#
+# Unlike the old workflow, this one never commits back to the repo: the
+# GitHub activity data is generated fresh into the deployed site only.
+name: Deploy site to GitHub Pages
+
+on:
+  push:
+    branches: ['main']
+  schedule:
+    - cron: '17 10 * * *' # daily, ~2-3am Pacific
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; don't cancel one that's in progress.
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # If this step fails (e.g. a GitHub API hiccup), the site still deploys;
+      # the Meta page shows a short "activity unavailable" message instead.
+      - name: Collect GitHub activity for the Meta page
+        continue-on-error: true
+        run: node scripts/fetch-github-activity.mjs
+        env:
+          GITHUB_USER: Roseyroseo
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Copy only the files the website needs (not scripts, README, workflows)
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -r index.html assets data projects resume meta contact _site/
+          touch _site/.nojekyll
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

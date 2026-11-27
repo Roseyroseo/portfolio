@@ -1,39 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meta</title>
-    <link rel="stylesheet" href="../style.css">
-    <script src="https://d3js.org/d3.v7.min.js"></script>
-    <script type="module" src="../global.js"></script>
-    <script defer src="main.js"></script> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meta | Rosey A. Gutierrez</title>
+  <meta name="description" content="A look at Rosey A. Gutierrez's coding activity across all public GitHub repositories.">
+  <script>try { document.documentElement.style.colorScheme = localStorage.colorScheme || ''; } catch (e) {}</script>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="module" src="../assets/js/global.js"></script>
+  <script type="module" src="../assets/js/meta.js"></script>
 </head>
 <body>
-    <h1>Meta</h1>
+  <main id="main">
+    <header class="page-intro">
+      <p class="eyebrow">Meta</p>
+      <h1>My GitHub activity</h1>
+      <p>A look at how and when I code, across all of my public GitHub repositories. Refreshed daily.</p>
+    </header>
 
-    <div id="stats"><h2>Summary</h2></div>
+    <!-- Everything below is filled in by assets/js/meta.js from data/github-activity.json -->
+    <div id="gh-profile" class="gh-profile"></div>
+    <dl id="stats" class="stats"></dl>
 
-    <h2>Commits by time of day</h2>
-    <div id="chart"></div>
+    <section class="card chart-card" id="calendar-card" hidden>
+      <h3>Contributions in the past year</h3>
+      <p id="calendar-summary"></p>
+      <div id="calendar"></div>
+    </section>
+
+    <section class="card chart-card">
+      <h3>Commits by time of day</h3>
+      <p>Each dot is a commit, colored by repository. Drag across the chart to select commits and see which projects they belong to.</p>
+      <div id="chart"></div>
+      <ul id="repo-legend" class="lang-legend"></ul>
+      <p id="selection-count" class="result-count" aria-live="polite">No commits selected</p>
+      <dl id="repo-breakdown" class="repo-breakdown"></dl>
+    </section>
+
+    <section class="card chart-card">
+      <h3>Languages</h3>
+      <p>Share of code across my repositories, by bytes of code.</p>
+      <div id="lang-bar" class="lang-bar"></div>
+      <ul id="lang-legend" class="lang-legend"></ul>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Recently active repositories</h2>
+        <a href="https://github.com/Roseyroseo?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories →</a>
+      </div>
+      <ul id="repo-list" class="repo-list"></ul>
+    </section>
+
+    <p id="data-note" class="form-hint data-note"></p>
+
+    <!-- Tooltip shown when hovering a commit dot -->
     <dl id="commit-tooltip" class="info tooltip" hidden>
-        <dt>Commit</dt>
-        <dd>
-          <a href="" id="commit-link" target="_blank"></a>
-        </dd>
-      
-        <dt>Date</dt>
-        <dd id="commit-date"></dd>
-      
-        <dt>Author</dt>
-        <dd id="commit-author"></dd>
-      
-        <dt>Lines Edited</dt>
-        <dd id="commit-lines"></dd>
+      <dt>Repo</dt><dd id="commit-repo"></dd>
+      <dt>Commit</dt><dd id="commit-message"></dd>
+      <dt>Date</dt><dd id="commit-date"></dd>
     </dl>
-    <p id="selection-count">No commits selected</p>
-    <dl id="language-breakdown" class="stats"></dl>
-
-    
+  </main>
 </body>
 </html>
