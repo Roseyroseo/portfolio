@@ -1,5 +1,15 @@
 [
   {
+    "title": "Institutional-Characteristic-Effects-on-Post-Graduation-Earnings",
+    "year": "2026",
+    "featured": true,
+    "image": "assets/img/projects/postgradearn.png",
+    "description": "This project uses data from the U.S. Department of Education's College Scorecard, which provides comprehensive information on post-graduation earnings outcomes and institutional characteristics for federally-aided students.",
+    "links": {
+      "repo": "https://github.com/Roseyroseo/Institutional-Characteristic-Effects-on-Post-Graduation-Earnings"
+    }
+  },
+  {
     "title": "Investigating LLM Bias: A Human-Centered Audit",
     "year": "2026",
     "featured": true,
@@ -7,7 +17,7 @@
     "description": "Capstone bias audit of large language models across education, legal, employment, and mental-health scenarios. I led the education analysis: about 47,000 evaluations across 11 models testing for demographic bias in teacher evaluations and AI-text detection.",
     "links": {
       "site": "https://roseyroseo.github.io/LLMbias_audits/",
-      "repo": "https://github.com/Roseyroseo/LLMbias_audits"
+      "repo": "https://github.com/staeiou/auditlab_wi26"
     }
   },
   {
@@ -42,7 +52,10 @@
     "title": "The Current State of Data Science: Compensation and Representation",
     "year": "2024",
     "image": "assets/img/projects/DSToday.webp",
-    "description": "As data science and machine learning evolve as some of the most dynamic and impactful domains in technology, we analyze trends and patterns using the 2020 Kaggle DS & ML Survey, which gathered responses from over 20,000 participants across 171 countries and territories."
+    "description": "As data science and machine learning evolve as some of the most dynamic and impactful domains in technology, we analyze trends and patterns using the 2020 Kaggle DS & ML Survey, which gathered responses from over 20,000 participants across 171 countries and territories.",
+    "links": {
+      "repo": "https://github.com/Roseyroseo/data-science-today"
+    }
   },
   {
     "title": "Effects of Smoking on Gestation Development",
@@ -96,6 +109,9 @@
     "title": "EChALE STEM Lotería Dealer",
     "year": "2020",
     "image": "assets/img/projects/echale.webp",
-    "description": "A card dealer application for the EChALE STEM Lotería game, used during cultural fundraiser nights."
+    "description": "A card dealer application for the EChALE STEM Lotería game, used during cultural fundraiser nights.",
+    "links": {
+      "repo": "https://github.com/Roseyroseo/EChALE-STEM-Loteria---Swing"
+    }
   }
 ]
