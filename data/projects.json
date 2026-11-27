@@ -6,7 +6,8 @@
     "image": "assets/img/projects/postgradearn.png",
     "description": "This project uses data from the U.S. Department of Education's College Scorecard, which provides comprehensive information on post-graduation earnings outcomes and institutional characteristics for federally-aided students.",
     "links": {
-      "repo": "https://github.com/Roseyroseo/Institutional-Characteristic-Effects-on-Post-Graduation-Earnings"
+      "repo": "https://github.com/Roseyroseo/Institutional-Characteristic-Effects-on-Post-Graduation-Earnings",
+      "slides": "https://docs.google.com/presentation/d/1WP0WFLKBwMawJKC5MShCxtom8hKmq8fM5D1TlRLrvhA/edit?usp=sharing"
     }
   },
   {
@@ -97,7 +98,10 @@
     "title": "The Coded Gaze: Raising Awareness about Algorithmic Bias",
     "year": "2021",
     "image": "assets/img/projects/coded.webp",
-    "description": "In collaboration with the Umoja Community, we raised awareness of the bias embedded in algorithms and its impact on marginalized communities, aiming to increase representation in tech and data science."
+    "description": "In collaboration with the Umoja Community, we raised awareness of the bias embedded in algorithms and its impact on marginalized communities, aiming to increase representation in tech and data science.",
+    "links": {
+      "slides": "https://github.com/Roseyroseo/EChALE-STEM-Loteria---Swing"
+    }
   },
   {
     "title": "Observing Broad Line Features Within Active Galactic Nuclei",
