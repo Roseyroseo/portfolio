@@ -1,5 +1,16 @@
 [
   {
+  "title": "Did Monthly Child Tax Credit Checks Help Families Eat?",
+  "year": "2026",
+  "image": "assets/img/projects/food_insufficiency.png",
+  "description": "A replication and extension of Shafer et al. (2022), Association of the Implementation of Child Tax Credit Advance Payments With Food Insufficiency in US Households (JAMA Network Open 5(1): e2143296), using public Census Household Pulse Survey microdata.",
+  "featured": true,
+  "links": {
+    "slides": "https://docs.google.com/presentation/d/1YyAVI_v0XV24N4lolxRNz2-XJN3Q1guskW5IOw30mAM/edit?usp=sharing",
+    "repo": "https://github.com/Roseyroseo/CTC-Food-Insufficiency"
+  }
+  },
+  {
     "title": "Institutional-Characteristic-Effects-on-Post-Graduation-Earnings",
     "year": "2026",
     "featured": true,
