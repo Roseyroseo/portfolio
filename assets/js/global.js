@@ -142,7 +142,7 @@ export async function loadProjects() {
  */
 export function renderProjectCard(project, headingLevel = 'h3') {
   const links = { ...(project.url ? { site: project.url } : {}), ...(project.links || {}) };
-  const primaryUrl = links.site || links.repo || links.report;
+  const primaryUrl = links.site || links.repo || links.report || links.slides || links.video;
 
   const media = project.image
     ? el('img', { src: asset(project.image), alt: '', loading: 'lazy' })
