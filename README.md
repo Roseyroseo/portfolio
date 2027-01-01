@@ -61,7 +61,7 @@ Add an entry to `data/projects.json`. Projects are sorted newest year first auto
 | `title`, `year`, `description` | yes | |
 | `image` | no | Path from the site root. Leave it out to show a simple placeholder. About 900px wide works well. |
 | `featured` | no | `true` shows it on the Home page (the first 3 featured are shown). If none are featured, Home shows the 3 newest. |
-| `links` | no | Any of `site`, `repo`, `report`, `slides`, `video`. Each one becomes a button on the card, and the title links to the first of site → repo → report. |
+| `links` | no | Any of `site`, `repo`, `report`, `slides`, `video`, `results`. Each one becomes a button on the card, and the title links to the first of site → repo → report. |
 
 To make a WebP thumbnail: `convert screenshot.png -resize 900x\> -quality 82 my-new-project.webp` (ImageMagick), or use any online converter. PNG and JPG work too.
 
