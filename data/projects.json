@@ -1,5 +1,17 @@
 [
   {
+  "title": "Car-Free Food Access in San Diego County",
+  "year": "2026",
+  "image": "assets/img/projects/SDCarFood.png",
+  "description": "Which San Diego County census tracts have high concentrations of zero-vehicle households that can reach neither a full-service grocery store nor a frequent transit stop on foot? Where are these car-free food access gaps spatially clustered?",
+  "featured": true,
+  "links": {
+    "report": "https://drive.google.com/file/d/1lCMTcd90-hioVplZwk-XS_TZ5Dksbcwx/view?usp=sharing",
+    "results":"https://docs.google.com/spreadsheets/d/160a1VQtzgPpvQljg6Y1qlWmSkOw4PwBI/edit?usp=sharing&ouid=113539932669949542683&rtpof=true&sd=true",
+    "repo": "https://github.com/Roseyroseo/SD-Car-Free-Food-Access"
+  }
+  },
+  {
   "title": "Did Monthly Child Tax Credit Checks Help Families Eat?",
   "year": "2026",
   "image": "assets/img/projects/food_insufficiency.png",
@@ -11,17 +23,6 @@
   }
   },
   {
-    "title": "Institutional-Characteristic-Effects-on-Post-Graduation-Earnings",
-    "year": "2026",
-    "featured": true,
-    "image": "assets/img/projects/postgradearn.png",
-    "description": "This project uses data from the U.S. Department of Education's College Scorecard, which provides comprehensive information on post-graduation earnings outcomes and institutional characteristics for federally-aided students.",
-    "links": {
-      "slides": "https://docs.google.com/presentation/d/1WP0WFLKBwMawJKC5MShCxtom8hKmq8fM5D1TlRLrvhA/edit?usp=sharing",
-      "repo": "https://github.com/Roseyroseo/Institutional-Characteristic-Effects-on-Post-Graduation-Earnings"
-    }
-  },
-  {
     "title": "Investigating LLM Bias: A Human-Centered Audit",
     "year": "2026",
     "featured": true,
@@ -30,6 +31,17 @@
     "links": {
       "site": "https://roseyroseo.github.io/LLMbias_audits/",
       "repo": "https://github.com/staeiou/auditlab_wi26"
+    }
+  },
+  {
+    "title": "Institutional-Characteristic-Effects-on-Post-Graduation-Earnings",
+    "year": "2026",
+    "featured": true,
+    "image": "assets/img/projects/postgradearn.png",
+    "description": "This project uses data from the U.S. Department of Education's College Scorecard, which provides comprehensive information on post-graduation earnings outcomes and institutional characteristics for federally-aided students.",
+    "links": {
+      "slides": "https://docs.google.com/presentation/d/1WP0WFLKBwMawJKC5MShCxtom8hKmq8fM5D1TlRLrvhA/edit?usp=sharing",
+      "repo": "https://github.com/Roseyroseo/Institutional-Characteristic-Effects-on-Post-Graduation-Earnings"
     }
   },
   {
