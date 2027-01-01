@@ -115,6 +115,7 @@ const LINK_LABELS = {
   report: 'Report',
   slides: 'Slides',
   video: 'Video',
+  results: 'Results',
 };
 
 /**
